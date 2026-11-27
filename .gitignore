@@ -1,0 +1,6 @@
+# 대시보드 잠금 비밀번호는 로컬 전용입니다. 어떤 경우에도 커밋하지 마세요.
+.lock_pass
+dashboard/.lock_pass
+*.lock_pass
+.DS_Store
+node_modules/
