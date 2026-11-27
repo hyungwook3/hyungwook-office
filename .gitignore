@@ -1,6 +1,9 @@
-# 대시보드 잠금 비밀번호는 로컬 전용입니다. 어떤 경우에도 커밋하지 마세요.
+# 대시보드 잠금 비밀번호·salt 는 로컬 전용입니다. 어떤 경우에도 커밋하지 마세요.
 .lock_pass
+.lock_salt
 dashboard/.lock_pass
+dashboard/.lock_salt
 *.lock_pass
+*.lock_salt
 .DS_Store
 node_modules/
